@@ -1,0 +1,2 @@
+C:\Users\tanulo\source\repos\Gyakoelat_BihariKristof\Gyakoelat_BihariKristof\obj\Debug\Gyakoelat_BihariKristof.csprojAssemblyReference.cache
+C:\Users\tanulo\source\repos\Gyakoelat_BihariKristof\Gyakoelat_BihariKristof\obj\Debug\Gyakoelat_BihariKristof.csproj.CoreCompileInputs.cache
